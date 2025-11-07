@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <title>Приложение для заметок</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+</head>
+<body>
+<div class="popup-box">
+  <div class="popup">
+    <div class="content">
+      <header>
+        <p></p>
+        <i class="uil uil-times"></i>
+      </header>
+      <form action="#">
+        <div class="row title">
+          <label>Заголовок</label>
+          <input type="text" spellcheck="false">
+        </div>
+        <div class="row description">
+          <label>Описание</label>
+          <textarea spellcheck="false"></textarea>
+        </div>
+        <button>Сохранить заметку</button>
+      </form>
+    </div>
+  </div>
+</div>
+<div class="search-box">
+  <i class="uil uil-search search-icon"></i>
+  <input type="text" id="searchInput" placeholder="Поиск заметок...">
+</div>
+<div class="storage-selector">
+  <label for="storageTypeSelect">Способ хранения:</label>
+  <select id="storageTypeSelect">
+    <option value="local">Локально</option>
+    <option value="server">На сервере (SQLite)</option>
+  </select>
+</div>
+<div class="wrapper">
+  <li class="add-box">
+    <div class="icon"><i class="uil uil-plus"></i></div>
+    <p>Добавить новую заметку</p>
+  </li>
+</div>
+
+
+
+<script src="skript.js"></script>
+
+</body>
+</html>
